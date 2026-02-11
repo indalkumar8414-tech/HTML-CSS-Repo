@@ -1,0 +1,236 @@
+#outer{
+  height:1000px;
+  width:1825px;
+  
+  background-image:url('bg.jpg');
+}
+
+#header{
+  height:90px;
+  width:1825px;
+  
+}
+
+#bar{
+  height:50px;
+  width:20px;
+  padding: 30px 20px 0px 40px;
+  font-size:20px;
+  color:white;
+  float:left;
+}
+
+#gmail{
+  height:50px;
+  width:20px;
+  padding: 30px 7px 0px 0px;
+  font-size:23px;
+  color:white;
+  float:left;
+}
+
+#word{
+  height:50px;
+  width:34px;
+      margin: 28px 30px 0px 10px;
+  font-size:22px;
+  color:white;
+  float:left;
+}
+
+#searchbox{
+  height:20px;
+  width:450px;
+  margin: 15px 0px 0px 31px;
+  padding: 10px 0px 14px 11px;
+  font-size:16px;
+  color:white;
+  float:left;
+  border:1px solid white;
+  border-radius:20px;
+
+}
+
+#sliders{
+ height:14px;
+ width:15px;
+    margin: -11px 0px 0px 420;
+    float:left;
+}
+
+.symbol{
+  height:78px;
+  width:200px;
+ 
+  float:right;
+}
+
+#Ha{
+   height:25px;
+   width:25px;
+   border-radius:50%;
+   border:1px solid black;
+    margin: 25px 0px 0px 0px;
+   float:left;
+}
+
+#HA #HA1{
+ 
+  margin:7px;
+}
+
+#HB{
+   height:25px;
+   width:25px;
+    margin: 30px 0px 0px 15px;
+   float:left;
+   font-size:20px;
+}
+
+
+#HC{
+   height:25px;
+   width:25px;
+    margin: 30px 0px 0px 15px;
+   float:left;
+   font-size:20px;
+}
+
+#HE{
+   height:25px;
+   width:25px;
+   border-radius:50%;
+   border:1px solid black;
+    margin: 25px 0px 0px 0px;
+   float:left;
+   background-image:url('Passport_Photograph.jpg');
+   background-size:cover;
+}
+
+#mid{
+   height:900px;
+   width:1825px;
+   
+}
+
+
+#mid1{
+   height:900px;
+   width:300px;
+   
+   float:left;
+  }
+#mid2{
+   height:850px;
+   width:1420px;
+   background-color:white; 
+   float:left;
+   border-radius:20px;
+opacity:0.8;
+  }
+#mid3{
+   height:900px;
+   width:100px;
+    
+   float:left;
+  }
+
+#left1{
+  height:40px;
+  width:120px;
+  background-color:white;
+padding: 20px 0px 0px 20px;
+      margin: 10px 0px 0px 10px;
+  border-radius:20px;
+}
+
+.left2{
+  height:29px;
+  width:240px;
+opacity:0.5;
+  background-color:white;
+padding: 13px 0px 0px 20px;
+      margin: 10px 0px 0px 0px;
+  border-radius:0px 20px 20px 0px;
+}
+
+.left3{
+  height:29px;
+  width:240px;
+  color:white;
+padding: 13px 0px 0px 20px;
+      margin: 10px 0px 0px 0px;
+  border-radius:0px 20px 20px 0px;
+}
+
+
+#left4{
+  height:40px;
+  width:290px;
+  color:white;
+padding: 20px 0px 0px 20px;
+      margin: 10px 0px 0px 10px;
+
+}
+
+#mid2h{
+  height:40px;
+  width:1417px;
+padding: 0px 0px 0px 14px;
+   margin: 10px 0px 0px 10px;
+}
+
+
+#mid2nav{
+  height:130px;
+  width:1420px;
+ 
+
+}
+
+
+#mid2body{
+  height:40px;
+  width:1388px;
+  
+  padding:20px 15px 0px 15px;
+
+}
+
+
+.mid2body1{
+  height:32px;
+  width:1388px;
+  
+    padding:16px 15px 0px 15px;
+}
+
+
+
+.mid31{
+    height:70px;
+    width:40px;
+    
+    margin:25px 0px 0px 30px;
+    
+}
+
+.mid32{
+    height:70px;
+    width:40px;
+    
+    margin:60px 0px 0px 35px;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
